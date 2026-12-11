@@ -37,7 +37,7 @@ async function loadRelease() {
         const data = await response.json();
 
         const apk = data.assets.find(
-            asset => asset.name === "SWITCH.apk"
+           asset => asset.name === "app-release.apk"
         );
 
         if (!apk) {
